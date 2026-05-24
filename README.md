@@ -1,6 +1,6 @@
-# GitHub Workflows + YAML — Complete Collaborative Guide
+# GitHub Workflows
 
-> Learn GitHub Actions and YAML from zero to real team workflows.
+> Lol I checked this after so long, I remember wasting so much time for writing this guide
 
 ---
 
